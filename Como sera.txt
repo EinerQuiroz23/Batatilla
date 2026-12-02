@@ -1,0 +1,45 @@
+Quiero crear una aplicación móvil con React Native llamada "AquaRuta Acandí" para una empresa de distribución de agua en Acandí, Chocó, Colombia.
+
+La app debe ser 100% offline-first (funciona sin internet).
+
+### Roles de usuario:
+
+1. **Administrador / Cajera** (1 o 2 personas)
+   - Acceso completo
+   - Dashboard general
+   - Generar y asignar rutas del día
+   - Ver producción, ventas, inventario y reportes
+   - Control de usuarios
+
+2. **Vendedor (Ruta)**
+   - Inicia sesión con su propio usuario
+   - Antes de salir: carga la cantidad de productos con los que sale (pacas pequeñas, pacas grandes y baldes)
+   - Inicia ruta y ve su mapa offline de Acandí con la zona asignada
+   - Mientras está en la calle registra ventas por lugar (puede escribir el nombre del lugar, ejemplo: "Planeta de...", "Barrio Centro", etc.)
+   - El inventario que cargó se va descontando automáticamente con cada venta
+   - Al final puede ver resumen de lo vendido y lo que le quedó
+
+3. **Productor / Empacador**
+   - Solo puede reportar producción
+   - En cada corte o descanso registra cuántas pacas pequeñas y grandes fabricó
+   - Eso aumenta el stock disponible
+
+### Funcionalidades principales:
+- Inventario en tiempo real (aunque sea offline)
+- Mapa offline de Acandí (usando MapLibre o Mapsforge)
+- Asignación de rutas por sectores para que los vendedores no se crucen
+- Registro rápido de ventas por ubicación
+- Sistema de roles y usuarios
+- Todo se guarda localmente (SQLite) y se sincroniza cuando haya internet
+
+### Diseño:
+- Interfaz simple y clara (los usuarios no son técnicos)
+- En español
+- Colores azules y blancos
+- Badge permanente de "Modo Offline"
+
+Empieza creando:
+1. La estructura del proyecto
+2. El sistema de autenticación y roles
+3. Los modelos de datos
+4. Las pantallas principales según cada rol
